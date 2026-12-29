@@ -305,7 +305,7 @@ div.blue-box {
     padding:20px 10px;
 }
 
-div.red-box {
+.red-box {
     box-shadow: 5px 5px 5px #ffe4e4;
     border:1px solid var(--hpyc-red);
     background-color:rgba(255, 230, 230, 0.15);
